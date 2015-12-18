@@ -1,4 +1,6 @@
 ##Paas Enablement
+###Overview
+Many times you will go to a client environment, and they will need you to connect to an existing IDM server that is in place. Openshift supports TLS and Kerbos authentication.
 
 ###Class Exercise:
 
