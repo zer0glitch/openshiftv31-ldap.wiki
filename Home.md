@@ -5,6 +5,7 @@ Many times you will go to a client environment, and they will need you to connec
 ###Class Exercise:
 
 1.  Stand up LDAP server.  Instructions/playbook given.  Including Apache directory studio
+    - https://github.com/zer0glitch/openshiftv31-ldap/wiki/Installing-ApacheDS-in-OSE-Lab
 2.  Configure openshift for ldap authorization
 3.  Add a user to ldap
 4.  Constrain login to openshift users group
