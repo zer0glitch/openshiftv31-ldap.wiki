@@ -52,3 +52,5 @@ ldapmodify -h localhost -p 10389 -D "uid=admin,ou=system" -w secret < /tmp/group
   - [LDAP Provider Configuration](https://docs.openshift.com/enterprise/3.0/admin_guid/configuring_authentication.html#LDAPPasswordIdentityProvider)
 
   - [Modifying database with LDIF](https://access.redhat.com/documentation/en-US/Red_Hat_Directory_Server/8.2/html/Administration_Guide/Creating_Directory_Entries-LDIF_Update_Statements.html)
+  
+  - [Syncing LDAP Groups](https://docs.openshift.com/enterprise/3.1/install_config/syncing_groups_with_ldap.html)
