@@ -1,40 +1,4 @@
 ##Configuring Openshift lab for ldap authentication
-1.  Add a new identity provider
-```
-oauthConfig:
-  assetPublicURL: https://<opentlcip>:8443/console/
-  grantConfig:
-    method: auto
-  identityProviders:
-  - name: apachedsldapauth
-    challenge: true
-    login: true
-    provider:
-      apiVersion: v1
-      kind: LDAPPasswordIdentityProvider
-      attributes:
-        id:
-        - dn
-        name:
-        - cn
-        preferredUsername:
-        - uid
-      bindDN: "uid=admin,ou=system"
-      bindPassword: "secret"
-      insecure: true
-      url: "ldap://<opentlcip>:10389/dc=opentlc07a7,dc=com?uid"
-  masterCA: ca.crt
-  masterPublicURL: https://<opentlcip>:8443
-  masterURL: https://<opentlcip>:8443
-  sessionConfig:
-    sessionMaxAgeSeconds: 3600
-    sessionName: ssn
-    sessionSecretsFile: /etc/origin/master/session-secrets.yaml
-  tokenConfig:
-    accessTokenMaxAgeSeconds: 86400
-    authorizeTokenMaxAgeSeconds: 500
-
-```
 
 
 ##Perform the following actions on your jump server or another server to install ApacheDS  
