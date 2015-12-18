@@ -17,6 +17,6 @@ Many times you will go to a client environment, and they will need you to connec
 
 ### References
 
-https://docs.openshift.com/enterprise/3.0/admin_guid/configuring_authentication.html#LDAPPasswordIdentityProvider
+  - https://docs.openshift.com/enterprise/3.0/admin_guid/configuring_authentication.html#LDAPPasswordIdentityProvider
 
-https://access.redhat.com/documentation/en-US/Red_Hat_Directory_Server/8.2/html/Administration_Guide/Creating_Directory_Entries-LDIF_Update_Statements.html
+  - https://access.redhat.com/documentation/en-US/Red_Hat_Directory_Server/8.2/html/Administration_Guide/Creating_Directory_Entries-LDIF_Update_Statements.html
